@@ -1,4 +1,6 @@
 ## Settings
+Deployment-specific configuration options are set in `./private/settings.json`
+
 Example configuration
 ```yaml
 {
