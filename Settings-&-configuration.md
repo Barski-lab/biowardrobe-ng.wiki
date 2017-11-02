@@ -76,3 +76,5 @@ where
     - `url` - LDAP server URL
     - `dn` and `password` - user's _Distinguished Name_ and _password_ to perform BIND operation
     - `dc` - the base object entry in the tree relative to which the SEARCH operation will be performed
+* `public` - configuration section available both on the client and on the server. 
+    - 
