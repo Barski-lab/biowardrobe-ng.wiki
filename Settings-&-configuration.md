@@ -1,5 +1,5 @@
 ## Settings
-```json
+```yaml
 {
   "name": "BioWardrobe-NG",
   "logLevel": "debug",
