@@ -74,5 +74,5 @@ where
     - `pass` - user's password
 * `ldap` - ldap configuration section used by [ldapjs](https://www.npmjs.com/package/ldapjs) to authorise the users connected to BioWardroe-NG (look for details in [ldap.ts](https://github.com/Barski-lab/biowardrobe-ng/blob/master/imports/server/modules/ldap.ts))
     - `url` - LDAP server URL
-    - `dn` and `password` - user's _Distinguished Name_ and _password_ to establish authentication state for LDAP session (to perform BIND operation)
-    - `dc` - the base object entry relative to which the search is to be performed
+    - `dn` and `password` - user's _Distinguished Name_ and _password_ to perform BIND operation
+    - `dc` - the base object entry in the tree relative to which the SEARCH operation will be performed
