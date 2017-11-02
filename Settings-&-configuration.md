@@ -1,7 +1,11 @@
 ## Settings
-Deployment-specific configuration options are set in `./private/settings.json`
 
-Example configuration
+Deployment-specific configuration can be set in two ways:
+* using `meteor --settings [file.json]` for development mode
+* using `METEOR_SETTINGS` environmental variable for produciton mode
+
+For both of the cases [example configuration](https://github.com/Barski-lab/biowardrobe-ng/blob/master/private/settings.json.sample) will include the following fields
+
 ```yaml
 {
   "name": "BioWardrobe-NG",
@@ -62,3 +66,8 @@ Example configuration
     }
 }
 ```
+where
+
+* `logLevel` - used by [Bunyan](https://www.npmjs.com/package/bunyan) logging library and can take one of the following values `['FATAL', 'ERROR', 'WARN', 'INFO', 'DEBUG']`
+* `extra_users` - array of users to be added after system startup (`email` should be unique)
+* `ldap` - ldap configuration section used by [ldapjs](https://www.npmjs.com/package/ldapjs)
