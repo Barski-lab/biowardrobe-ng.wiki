@@ -69,7 +69,9 @@ For both of the cases [example configuration](https://github.com/Barski-lab/biow
 where
 
 * `logLevel` - used by [Bunyan](https://www.npmjs.com/package/bunyan) logging library, can take one of the following values `['FATAL', 'ERROR', 'WARN', 'INFO', 'DEBUG']`
-* `extra_users` - array of users to be added after system startup (`email` value should be unique)
+* `extra_users` - array of users to be added after system startup
+    - `email` - unique user's email
+    - `pass` - user's password
 * `ldap` - ldap configuration section used by [ldapjs](https://www.npmjs.com/package/ldapjs)
     - `url` - LDAP server URL
     - `dn` and `password` - user's _Distinguished Name_ and _password_ to establish authentication state for LDAP session (to perform BIND operation)
