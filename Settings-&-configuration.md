@@ -82,3 +82,4 @@ where
     - `staleSessionHeartbeatInterval` - interval (in ms) at which activity heartbeats are sent up to the server
     - `staleSessionPurgeInterval` - interval (in ms) at which stale sessions are purged i.e. found and forcibly logged out
     - `staleSessionActivityEvents` - the jquery events which are considered indicator of activity
+* `oauth2server` - configuration section for [oauth2-server](https://www.npmjs.com/package/node-oauth2-server)
