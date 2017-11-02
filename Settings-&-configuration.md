@@ -75,3 +75,4 @@ where
 * `ldap` - ldap configuration section used by [ldapjs](https://www.npmjs.com/package/ldapjs)
     - `url` - LDAP server URL
     - `dn` and `password` - user's _Distinguished Name_ and _password_ to establish authentication state for LDAP session (to perform BIND operation)
+    - `dc` - the base object entry relative to which the search is to be performed
