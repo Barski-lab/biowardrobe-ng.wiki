@@ -1,5 +1,5 @@
 ## Settings
-```
+```json
 {
   "name": "BioWardrobe-NG",
   "logLevel": "debug",
