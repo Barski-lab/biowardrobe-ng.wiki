@@ -79,6 +79,6 @@ where
 * `public` - configuration section available both on the client and on the server, currently includes settings only for
 [stale-session](https://atmospherejs.com/zuuk/stale-session) to handle session timeouts
     - `staleSessionInactivityTimeout` - the amount of time (in ms) after which, if no activity is noticed, a session will be considered stale
-    - `staleSessionPurgeInterval` - interval (in ms) at which stale sessions are purged i.e. found and forcibly logged out
     - `staleSessionHeartbeatInterval` - interval (in ms) at which activity heartbeats are sent up to the server
+    - `staleSessionPurgeInterval` - interval (in ms) at which stale sessions are purged i.e. found and forcibly logged out
     - `staleSessionActivityEvents` - the jquery events which are considered indicator of activity
