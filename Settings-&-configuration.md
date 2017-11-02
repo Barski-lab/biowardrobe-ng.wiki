@@ -76,7 +76,7 @@ where
     - `url` - LDAP server URL
     - `dn` and `password` - user's _Distinguished Name_ and _password_ to perform BIND operation
     - `dc` - the base object entry in the tree relative to which the SEARCH operation will be performed
-* `public` - configuration section available both on the client and on the server, now includes settings only for
+* `public` - configuration section available both on the client and on the server, currently includes settings only for
 [stale-session](https://atmospherejs.com/zuuk/stale-session) Atmosphere package to handle session timeouts
     - `staleSessionInactivityTimeout` - the amount of time (in ms) after which, if no activity is noticed, a session will be considered stale
     - `staleSessionPurgeInterval` - interval (in ms) at which stale sessions are purged i.e. found and forcibly logged out
