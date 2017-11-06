@@ -16,7 +16,8 @@ For both of the cases [example configuration](https://github.com/Barski-lab/biow
     "from": "user@mydomain.com"
   },
   "extra_users":[
-      {"email":"extra@user.com","pass":"usersecretpass"}
+      "extra-1@user.com",
+      "extra-2@user.com"
   ],
   "ldap": {
     "url": "ldap://192.168.1.1:389",
@@ -69,9 +70,8 @@ For both of the cases [example configuration](https://github.com/Barski-lab/biow
 where
 
 * `logLevel` - used by [Bunyan](https://www.npmjs.com/package/bunyan) logging library, can take one of the following values `['FATAL', 'ERROR', 'WARN', 'INFO', 'DEBUG']`
-* `extra_users` - array of users to be added after system startup
-    - `email` - unique user's email
-    - `pass` - user's password
+* `extra_users` - array of users emails to be added after system startup. By default each user is created with random password. If such a user wants to access BioWardrobe-NG for the
+first time, he must use _Forgot Password_ option and set the new password. Only users listed in this array are allowed to reset passwords.
 * `ldap` - ldap configuration section used by [ldapjs](https://www.npmjs.com/package/ldapjs) to authorise the users connected to BioWardroe-NG (_**look for details in**_ [ldap.ts](https://github.com/Barski-lab/biowardrobe-ng/blob/master/imports/server/modules/ldap.ts))
     - `url` - LDAP server URL
     - `dn` and `password` - user's _Distinguished Name_ and _password_ to perform BIND operation
@@ -83,4 +83,4 @@ where
     - `staleSessionPurgeInterval` - interval (in ms) at which stale sessions are purged i.e. found and forcibly logged out
     - `staleSessionActivityEvents` - the jquery events which are considered indicator of activity
 * `oauth2server` - configuration section for [oauth2-server](https://www.npmjs.com/package/node-oauth2-server)
-    - `clients` - array of objects which describes the clients 
+    - `clients` - array of objects which describes the clients
